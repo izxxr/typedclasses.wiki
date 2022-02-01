@@ -1,4 +1,4 @@
-# Welcome to the typedclasses documentation!
+# typedclasses
 Python classes with types validation at runtime. ***(Experimental & Under Development)***
 
 ## Installation
