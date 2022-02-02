@@ -1,3 +1,6 @@
+``class TypedClass``
+--------------------
+
 Represents a typed class that provides type validation at runtime.
 
 .. code-block:: py3
